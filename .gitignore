@@ -64,7 +64,6 @@ out/
 # Make-% heatmaps
 heatmaps/
 
-<<<<<<< HEAD
 # --- dependency stores, caches and build output (added 2026-11-05) ---
 bower_components/
 .deno/
@@ -87,7 +86,5 @@ build/
 Pods/
 DerivedData/
 .cache/
-=======
 # plan-loop runtime state, never committed
 logs/
->>>>>>> ce8d19e (gitignore: plan-loop runtime state under logs/)
